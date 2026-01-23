@@ -1,4 +1,5 @@
 import Header from "../Components/Header";
+import Footer from "../Components/Footer";
 
 export default function Redirect() {
   return (
@@ -24,8 +25,8 @@ export default function Redirect() {
             </div>
           </div>
         </div>
-
       </main>
+      <Footer />
     </>
   );
 }
