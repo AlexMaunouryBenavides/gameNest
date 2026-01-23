@@ -5,6 +5,7 @@ import { FaComputer } from "react-icons/fa6";
 import type { IconType } from "react-icons";
 import { FaAppStoreIos } from "react-icons/fa";
 import { IoLogoAndroid } from "react-icons/io";
+import { FaLinux } from "react-icons/fa";
 export interface Platform {
     id: number;
     name: string;
@@ -45,5 +46,10 @@ export const platforme: Platform[] = [
         id: 7,
         name: "android",
         icon: IoLogoAndroid,
+    },
+    {
+        id: 8,
+        name: "Linux",
+        icon: FaLinux,
     }
 ];

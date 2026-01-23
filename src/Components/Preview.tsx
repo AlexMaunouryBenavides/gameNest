@@ -1,5 +1,5 @@
 import ReactPlayer from "react-player";
-import img from "../assets/Img/hero.png";
+import img from "../assets/Img/eldenring.png";
 export default function Preview() {
   return (
     <div className="max-w-300 md:py-20 py-10 m-auto flex flex-col gap-5 md:gap-10">
