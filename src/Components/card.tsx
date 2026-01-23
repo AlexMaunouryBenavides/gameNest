@@ -1,40 +1,14 @@
 
-import { platforme,  } from "../assets/Data/platforme";
-import {  useNavigate } from "react-router";
-import { useEffect, useState } from "react";
-interface GameData {
-    id: number;
-    title: string;
-    releaseYear: number;
-    platforms: string[];
-    image?: string;
-}
+import { platforme } from "../assets/Data/platforme";
+import { useNavigate } from "react-router";
+import { useFetchGame } from "./fetch";
 
-    
-export default function Card() {
+
+export default function Card( ) {
   const navigate = useNavigate();
-    const [gameData, setGameData] = useState<GameData | null>(null);
-    console.log(gameData);
-    useEffect(() => {
-async function getData() {
-    try {
-        const response = await fetch('https://api.rawg.io/api/games/3000?key=7afd3393dedb4430ba2251e1e058588f');
-        const data = await response.json();
-        setGameData({
-            id: data.id,
-            title: data.name,
-            releaseYear: new Date(data.released).getFullYear(),
-            platforms: data.platforms.map((p: any) => p.platform.name),
-            image: data.background_image,
-        });
-    }
-    catch (error) {
-        console.error('Error fetching data:', error);
-    }
-}
-getData();
+  const gameData = useFetchGame();
+  
 
-}, []);
   const handleCardClick = () => {
     navigate("/redirect");
   };
