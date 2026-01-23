@@ -14,7 +14,7 @@ export default function Filter() {
       </div>
 
       <input
-        className="placeholder-gamenest-blue/50 text-white w-[90%] bg-gamenest-blue/30 rounded-lg shadow-neon py-2.5 px-5 border-gamenest-blue/30 border outline-gamenest-blue"
+        className="placeholder-gamenest-blue/50 max-w-5xl text-white w-[90%] bg-gamenest-blue/30 rounded-lg shadow-neon py-2.5 px-5 border-gamenest-blue/30 border outline-gamenest-blue"
         type="text"
         placeholder="Filtre"
       />
