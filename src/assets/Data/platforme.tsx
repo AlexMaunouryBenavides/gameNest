@@ -1,7 +1,10 @@
 import { FaPlaystation } from "react-icons/fa";
+import { BsNintendoSwitch } from "react-icons/bs";
 import { FaXbox } from "react-icons/fa";
 import { FaComputer } from "react-icons/fa6";
 import type { IconType } from "react-icons";
+import { FaAppStoreIos } from "react-icons/fa";
+import { IoLogoAndroid } from "react-icons/io";
 export interface Platform {
     id: number;
     name: string;
@@ -23,4 +26,24 @@ export const platforme: Platform[] = [
         name: "PC",
         icon: FaComputer,
     },
+    {
+        id: 4,
+        name: "Nintendo",
+        icon: BsNintendoSwitch,
+    },
+    {
+        id: 5,
+        name: "iOS",
+        icon: FaAppStoreIos,
+    },
+    {
+        id: 6,
+        name: "macOS",
+        icon: FaComputer,
+    },
+    {
+        id: 7,
+        name: "android",
+        icon: IoLogoAndroid,
+    }
 ];
