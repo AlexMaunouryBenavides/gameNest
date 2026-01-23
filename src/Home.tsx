@@ -9,7 +9,7 @@ function Home() {
       <div className="bg-gamenest-deep-blue">
         <Header />
         <HomHero />
-        <Filter />
+
         <Footer />
       </div>
     </>
