@@ -1,3 +1,4 @@
+import Filter from "./Components/Filter";
 import Footer from "./Components/Footer";
 import Header from "./Components/Header";
 import Card from "./Components/card";
