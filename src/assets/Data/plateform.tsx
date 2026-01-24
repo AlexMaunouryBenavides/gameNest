@@ -20,7 +20,7 @@ export const platforms: Platform[] = [
   },
   {
     id: 3,
-    name: "Windows",
+    name: "PC",
     icon: FaWindows,
   },
 ];
