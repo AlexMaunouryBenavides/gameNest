@@ -1,0 +1,62 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 OPR/125.0.0.0" version="29.3.4">
+  <diagram name="Page-1" id="EsCFexjqduMNip9C1QOZ">
+    <mxGraphModel dx="997" dy="542" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YKIPBcncHZXRCZ38BUMG-1" parent="1" style="html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="560" width="840" as="geometry" />
+        </mxCell>
+        <mxCell id="YKIPBcncHZXRCZ38BUMG-16" parent="1" style="html=1;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="460" width="630" x="140" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="YKIPBcncHZXRCZ38BUMG-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Utilisateur" vertex="1">
+          <mxGeometry height="60" width="30" x="70" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="YKIPBcncHZXRCZ38BUMG-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Voir le catalogue&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;des jeux&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="140" x="240" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="YKIPBcncHZXRCZ38BUMG-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Filtrer les recherches" vertex="1">
+          <mxGeometry height="70" width="140" x="240" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="YKIPBcncHZXRCZ38BUMG-8" edge="1" parent="1" source="YKIPBcncHZXRCZ38BUMG-7" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="YKIPBcncHZXRCZ38BUMG-3" value="Extends">
+          <mxGeometry relative="1" width="160" x="-0.2941" y="-30" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="310" y="370" as="sourcePoint" />
+            <mxPoint x="470" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YKIPBcncHZXRCZ38BUMG-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Voir les informations&lt;div&gt;d&#39;un jeu&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="140" x="360" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="YKIPBcncHZXRCZ38BUMG-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Redirection vers&lt;div&gt;l&#39;éditeur&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="140" x="480" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="YKIPBcncHZXRCZ38BUMG-11" edge="1" parent="1" source="YKIPBcncHZXRCZ38BUMG-9" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="YKIPBcncHZXRCZ38BUMG-3" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="330" y="260" as="sourcePoint" />
+            <mxPoint x="490" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YKIPBcncHZXRCZ38BUMG-12" edge="1" parent="1" source="YKIPBcncHZXRCZ38BUMG-10" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;" target="YKIPBcncHZXRCZ38BUMG-9" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="461" y="250" as="sourcePoint" />
+            <mxPoint x="390" y="315" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YKIPBcncHZXRCZ38BUMG-13" edge="1" parent="1" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="100" y="279.5" as="sourcePoint" />
+            <mxPoint x="240" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YKIPBcncHZXRCZ38BUMG-14" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="Includes" vertex="1">
+          <mxGeometry height="26" width="60" x="360" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="YKIPBcncHZXRCZ38BUMG-15" parent="1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="Includes" vertex="1">
+          <mxGeometry height="26" width="60" x="530" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
