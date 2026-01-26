@@ -1,1 +1,12 @@
 @import "tailwindcss";
+
+@theme {
+  /* Définition des familles de polices */
+  --font-nosifer: "Nosifer", sans-serif;
+  --font-michroma: "Michroma", sans-serif;
+  --font-kanit: "Kanit", sans-serif;
+  --color-gamenest-blue: #5cc8ff;
+  --color-gamenest-deep-blue: #081318;
+
+  --shadow-neon: 3px 3px 15px 0px rgb(92 200 255 / 50%);
+}
